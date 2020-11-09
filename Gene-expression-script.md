@@ -4,4 +4,5 @@
 
 Usage:
 `get_gene_expressions.py -g <gene name> -t <tissue name> -n <number of cores>`
+
 `mpi exec -n <number of cores> calculate_gene_expressions.yp -g <gene name> -t <tissue name>`

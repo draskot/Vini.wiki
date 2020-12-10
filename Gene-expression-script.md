@@ -9,6 +9,6 @@ Usage:
 
 `export COSMICDB_PASS=<Cosmic password>`
 
-python `get_gene_expressions.py -g <gene name> -t <tissue name> -n <number of cores>`
+`python get_gene_expressions.py -g <gene name> -t <tissue name> -n <number of cores>`
 
 `mpi exec -n <number of cores> calculate_gene_expressions.py -g <gene name> -t <tissue name>`

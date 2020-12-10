@@ -11,4 +11,4 @@ Usage:
 
 `python get_gene_expressions_parallel.py -g <gene name> -t <tissue name> -n <number of cores>`
 
-`mpi exec -n <number of cores> calculate_gene_expressions.py -g <gene name> -t <tissue name>`
+`mpiexec -n <number of cores> calculate_gene_expressions.py -g <gene name> -t <tissue name>`

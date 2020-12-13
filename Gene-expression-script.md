@@ -9,9 +9,9 @@ Usage:
 
 `export COSMICDB_PASS=<Cosmic password>`
 
-`python get_gene_expression_parallel.py -g <gene name> -t <tissue name> -n <number of cores>`
+`python get_gene_expression_parallel.py -g <gene Uniprot ID or file path> -t <tissue name> -n <number of cores>`
 
-`mpiexec -n <number of cores> python calculate_gene_expression.py -g <gene name> -t <tissue name>`
+`mpiexec -n <number of cores> python calculate_gene_expression.py -g <gene name> -t <tissue name> -o <path-to-output-file>`
 
 After execution of script get_gene_expression_parallel.py files generated in ./genes/expressions/ are **not** removed. 
 

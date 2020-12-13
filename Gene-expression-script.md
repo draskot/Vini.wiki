@@ -2,7 +2,7 @@ First version of CosmicDB adapter for retrieval of gene expression data and para
 
 Gene argument (-g --gene) can be provided as single name (Uniprot notation) or as path to file containing gene Uniprot IDs, every gene ID in a new line.
 
-Tissue argument is always provided as a single name and all gene expressions are calculated for a single tissue samples.
+Tissue argument is always provided as a single name and all gene expressions are calculated for a single tissue sample.
 
 
 * requirements: Python 2.7, mpi4py

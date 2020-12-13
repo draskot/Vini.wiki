@@ -14,3 +14,6 @@ Usage:
 `mpiexec -n <number of cores> python calculate_gene_expression.py -g <gene name> -t <tissue name>`
 
 After execution of script get_gene_expression_parallel.py files generated in ./genes/expressions/ are **not** removed. 
+
+Getting gene expressions from CSV list of UniprotIDs:
+`python get_gene_expression_parallel.py -g <path-to-CSV-list> -t <tissue name> -n <number of cores>`

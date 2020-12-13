@@ -17,3 +17,6 @@ After execution of script get_gene_expression_parallel.py files generated in ./g
 
 Getting gene expressions from CSV list of UniprotIDs:
 `python get_gene_expression_parallel.py -g <path-to-CSV-list> -t <tissue name> -n <number of cores>`
+
+Batch calculation of Z-scores for list of genes:
+`python calculate_multiple_gene_expressions.py -g ./genes/calculate_list -t breast -o ./genes/expression_scores.csv -n 12`

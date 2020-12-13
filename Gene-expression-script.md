@@ -19,6 +19,10 @@ Getting gene expressions from CSV list of UniprotIDs:
 
 `python get_gene_expression_parallel.py -g <path-to-CSV-list> -t <tissue name> -n <number of cores>`
 
+Batch download of gene expressions from CosmicDB:
+
+`python get_gene_expression_parallel.py -g ./genes/uniprot_entries_small.txt -t breast -n 12`
+
 Batch calculation of Z-scores for list of genes:
 
 `python calculate_multiple_gene_expressions.py -g ./genes/calculate_list -t breast -o ./genes/expression_scores.csv -n 12`

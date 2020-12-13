@@ -1,8 +1,8 @@
 First version of CosmicDB adapter for retrieval of gene expression data and parallel calculation of average Z-scores. It uses mpi4py for parallel execution and pandas for indexing CSV tables. 
 
-Gene argument (-g --gene) can be provided as single name (Uniprot notation) or as path to file containing gene Uniprot IDs, every gene ID in new line.
+Gene argument (-g --gene) can be provided as single name (Uniprot notation) or as path to file containing gene Uniprot IDs, every gene ID in a new line.
 
-Tissue argument is always provided as a single name and all gene expressions are calculated for single tissue samples.
+Tissue argument is always provided as a single name and all gene expressions are calculated for a single tissue samples.
 
 
 * requirements: Python 2.7, mpi4py

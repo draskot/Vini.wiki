@@ -5,7 +5,7 @@ Gene argument (-g --gene) can be provided as single name (Uniprot notation) or a
 Tissue argument is always provided as a single name and all gene expressions are calculated for a single tissue sample.
 
 
-* requirements: Python 2.7, mpi4py
+* requirements: Python 2.7, mpi4py, pandas
 * setup COSMICDB_USER and COSMICDB_PASS environment variables
 * download token has to be manually obtained from https://cancer.sanger.ac.uk/cosmic/download/
 * default WORKING_DIR is ./genes/expressions/

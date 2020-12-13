@@ -9,13 +9,13 @@ Usage:
 
 `export COSMICDB_PASS=<Cosmic password>`
 
-Get expression data for single gene from CosmicDB:
+Get expression data from CosmicDB:
 
 `python get_gene_expression_parallel.py -g <gene Uniprot ID or file path> -t <tissue name> -n <number of cores>`
 
-Calculate average expression for single gene:
+Calculate average Z-score expression:
 
-`mpiexec -n <number of cores> python calculate_gene_expression.py -g <gene name> -t <tissue name> -o <path-to-output-file>`
+`mpiexec -n <number of cores> python calculate_gene_expression.py -g <gene name or file path> -t <tissue name> -o <path-to-output-file>`
 
 After execution of script get_gene_expression_parallel.py files generated in ./genes/expressions/ are **not** removed. 
 

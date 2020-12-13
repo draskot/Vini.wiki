@@ -25,4 +25,4 @@ Batch download of gene expressions from CosmicDB:
 
 Batch calculation of Z-scores for list of genes:
 
-`python calculate_multiple_gene_expressions.py -g ./genes/uniprot_entries_small.txt -t breast -o ./genes/expression_scores.csv -n 12`
+`python batch_calculate_gene_expressions.py -g ./genes/uniprot_entries_small.txt -t breast -o ./genes/expression_scores.csv -n 12`

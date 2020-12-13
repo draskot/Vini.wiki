@@ -36,7 +36,7 @@ Example of batch download from CosmicDB:
 
 Batch calculation of Z-scores for list of genes:
 
-`python batch_calculate_gene_expressions.py -g <path-to-gene-list-file> -t breast -o <path-to-csv-output> -n <core-number>`
+`python batch_calculate_gene_expressions.py -g <path-to-gene-list-file> -t breast -o <path-to-csv-output> -n <number of cores>`
 
 Example:
 

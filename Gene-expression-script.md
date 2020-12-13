@@ -9,17 +9,21 @@ Usage:
 
 `export COSMICDB_PASS=<Cosmic password>`
 
+Get expression data for single gene from CosmicDB:
+
 `python get_gene_expression_parallel.py -g <gene Uniprot ID or file path> -t <tissue name> -n <number of cores>`
+
+Calculate average expression for single gene:
 
 `mpiexec -n <number of cores> python calculate_gene_expression.py -g <gene name> -t <tissue name> -o <path-to-output-file>`
 
 After execution of script get_gene_expression_parallel.py files generated in ./genes/expressions/ are **not** removed. 
 
-Getting gene expressions from CSV list of UniprotIDs:
+Batch download of expression data from a list in file:
 
-`python get_gene_expression_parallel.py -g <path-to-CSV-list> -t <tissue name> -n <number of cores>`
+`python get_gene_expression_parallel.py -g <path-to--gene-list-file> -t <tissue name> -n <number of cores>`
 
-Batch download of gene expressions from CosmicDB:
+Example of batch download from CosmicDB:
 
 `python get_gene_expression_parallel.py -g ./genes/uniprot_entries_small.txt -t breast -n 12`
 

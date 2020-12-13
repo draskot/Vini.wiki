@@ -1,3 +1,8 @@
+First version of CosmicDB adapter for retrieval of gene expression data and parallel calculation of average Z-scores. It uses mpi4py for parallel execution and pandas for indexing CSV tables. 
+Gene argument (-g --gene) can be provided as single name (Uniprot notation) or as path to file containing gene Uniprot IDs, every gene ID in new line.
+Tissue argument is always provided as a single name and all gene expressions are calculated for single tissue samples.
+
+
 * requirements: Python 2.7, mpi4py
 * setup COSMICDB_USER and COSMICDB_PASS environment variables
 * download token has to be manually obtained from https://cancer.sanger.ac.uk/cosmic/download/
@@ -28,5 +33,9 @@ Example of batch download from CosmicDB:
 `python get_gene_expression_parallel.py -g ./genes/uniprot_entries_small.txt -t breast -n 12`
 
 Batch calculation of Z-scores for list of genes:
+
+`python batch_calculate_gene_expressions.py -g <path-to-gene-list-file> -t breast -o <path-to-csv-output> -n 12`
+
+Example:
 
 `python batch_calculate_gene_expressions.py -g ./genes/uniprot_entries_small.txt -t breast -o ./genes/expression_scores.csv -n 12`

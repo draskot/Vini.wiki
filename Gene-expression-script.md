@@ -12,7 +12,7 @@ Tissue argument is always provided as a single name and all gene expressions are
 
 Usage:
 
-`export COSMICDB_USER=<Cosmic username/email>`
+`export COSMICDB_USER=<Cosmic email>`
 
 `export COSMICDB_PASS=<Cosmic password>`
 

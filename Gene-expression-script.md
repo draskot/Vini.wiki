@@ -10,6 +10,7 @@ Tissue argument is always provided as a single name and all gene expressions are
 * download token has to be manually obtained from https://cancer.sanger.ac.uk/cosmic/download/ - it is valid for unknown period of time (48h - 14 days)
 * default WORKING_DIR is ./genes/expressions/
 
+
 Usage:
 
 `export COSMICDB_USER=<Cosmic email>`
@@ -18,7 +19,7 @@ Usage:
 
 Get expression data from CosmicDB:
 
-`python get_gene_expression_parallel.py -g <gene Uniprot ID or file path> -t <tissue name> -n <number of cores>`
+`python get_gene_expression_parallel.py -g <gene Uniprot ID or file path> -t <tissue name> -n <number of cores(for splitting CSV)>`
 
 Calculate average Z-score expression:
 

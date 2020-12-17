@@ -1,7 +1,10 @@
 CosmicDB download link: https://cancer.sanger.ac.uk/cosmic/downloadLogirati se 
+
 Download Filtered File - write name of ANY gene  
 
-Find URL for downloaded file (Firefox - open Downloads bar, right click on file -> **Copy Download Link**)Copy only last model:
+Find URL for downloaded file (Firefox - open Downloads bar, right click on file -> **Copy Download Link**)
+
+Copy only last number:
 
 https://cancer.sanger.ac.uk/cosmic-download/download/index?table=V92_38_COMPLETEGENEEXPRESSION&genename=BRAF&**token=41289101233654413656054517607566104**
 

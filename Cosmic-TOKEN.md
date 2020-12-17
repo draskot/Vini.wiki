@@ -1,4 +1,6 @@
-CosmicDB download link: https://cancer.sanger.ac.uk/cosmic/downloadLogirati se 
+CosmicDB download link: https://cancer.sanger.ac.uk/cosmic/download
+
+**Log in** 
 
 Download Filtered File - write name of ANY gene  
 

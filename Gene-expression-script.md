@@ -23,7 +23,7 @@ Get expression data from CosmicDB:
 
 Calculate average Z-score expression:
 
-`mpiexec -n <number of cores> python calculate_gene_expression.py -g <gene name or file path> -t <tissue name> -o <path-to-output-file>`
+`mpiexec -n <number of cores> python calculate_gene_expression.py -g <gene name or file path> -t <tissue_name> -o <path-to-output-file>`
 
 After execution of script get_gene_expression_parallel.py files generated in ./genes/expressions/ are **not** removed. 
 

@@ -7,12 +7,20 @@ CosmicDB allows download of already filtered gene mutations for specific tissue,
 Types of mutation:
 
 Substitution - missense
+
 Substitution - nonsense
+
 Substitution - coding silent
+
 Deletion - in frame
+
 Deletion - frame shift
+
 Insertion - frame shift
+
 Complex - deletion inframe
+
 Complex - frame shift
+
 Unknown
 

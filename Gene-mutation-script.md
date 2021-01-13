@@ -29,6 +29,7 @@ Types of mutation:
 * Unknown
 
 `python get_gene_mutation.py -g <gene Uniprot ID or file path> -t <tissue name> `
+
 `python generateMutatedFASTAseq.py`
 
 

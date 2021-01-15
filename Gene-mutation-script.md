@@ -1,4 +1,6 @@
-This script is downloading gene mutations for selected tissue from CosmicDB. After downloading CSV files with samples and gene mutations, it changes FASTA sequence of gene with top 10 distinct mutations. 
+Here we describe part of code for downloading gene mutations for selected tissue from CosmicDB. It consists of two scripts: `getGeneMutations.py` and `getMutatedFASTAseq.py`. First script fetches mutation data and FASTA sequences for a particualar gene or list of genes. Second script is used for filtering most often mutations and appling it to an original FASTA sequence.
+
+After downloading CSV files with samples and gene mutations, it changes FASTA sequence of gene with top 10 distinct mutations. 
 
 CosmicDB allows download of already filtered gene mutations for specific tissue, unlike gene expressions which have to be filtered for selected tissue in VINI. 
 
@@ -27,6 +29,8 @@ Types of mutation:
 * Complex - frame shift
 
 * Unknown
+
+Usage:
 
 `python get_gene_mutation.py -g <gene Uniprot ID or file path> -t <tissue name> `
 

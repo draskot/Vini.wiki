@@ -1,3 +1,5 @@
+How to obtain authentication token from Cosmic:
+
 1. CosmicDB download link: https://cancer.sanger.ac.uk/cosmic/download
 
 2. **Log in** 

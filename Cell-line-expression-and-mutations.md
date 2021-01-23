@@ -1,4 +1,9 @@
 
+Processing expressions from Cosmic:
+* files with filtered z-scores for every cell line are saved in `./genes/expressions` under name `expression_score_<cell_line>.csv`
+
+`python calculate_gene_expression_cell_line.py -g ./genes/uniprot_entries_null.txt`
+
 
 Getting mutations from Cosmic and processing them:
 

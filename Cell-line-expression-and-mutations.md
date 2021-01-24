@@ -4,6 +4,8 @@ Processing expressions from Cosmic:
 
 `python calculate_gene_expression_cell_line.py -g ./genes/uniprot_entries_null.txt`
 
+Script `calculate_gene_expression_cell_line.py` will save result CSV files in `./genes/expressions/` under name `expression_score_<cell_line>.csv`.
+
 
 
 Getting mutations from Cosmic and processing them:

@@ -1,6 +1,6 @@
 
 Processing expressions from Cosmic:
-* files with expressions for cell lines should be saved in `./genes/expressions/` under name <cell_line_name>.csv. They should be manually downloaded from Cosmic database-a. 
+* CSV files with expressions for cell lines should be saved in `./genes/expressions/` under name <cell_line_name>.csv. They should be manually downloaded from Cosmic database-a. 
 * files with filtered z-scores for every cell line are saved in `./genes/expressions/` under name `expression_score_<cell_line>.csv`
 
 `python calculate_gene_expression_cell_line.py -g ./genes/uniprot_entries_null.txt`

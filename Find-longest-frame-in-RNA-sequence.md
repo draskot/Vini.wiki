@@ -3,4 +3,4 @@ This script iterates through files in input directory looking for files with `.f
 Usage:
 `python find_longest_frame.py --input-dir <input directory>`
 
-`.frame` files are generated from DNA sequence using [https://web.expasy.org/translate/](https://web.expasy.org/translate/) service.
+`.frame` files are generated from DNA sequences using [https://web.expasy.org/translate/](https://web.expasy.org/translate/) service.

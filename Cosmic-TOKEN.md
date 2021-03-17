@@ -10,6 +10,6 @@ How to obtain authentication token from Cosmic:
 
 5. Copy only last number:
 
-https://cancer.sanger.ac.uk/cosmic-download/download/index?table=V92_38_COMPLETEGENEEXPRESSION&genename=BRAF&**token=41289101233654413656054517607566104**
+https://cancer.sanger.ac.uk/cosmic-download/download/index?table=V92_38_COMPLETEGENEEXPRESSION&genename=BRAF&token=**41289101233654413656054517607566104**
 
 6. Replace TOKEN_NUMBER with this new number in **get_gene_expression_parallel.py**

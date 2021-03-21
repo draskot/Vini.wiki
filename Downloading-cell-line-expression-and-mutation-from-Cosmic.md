@@ -12,3 +12,5 @@ Example of download link format for MCF7 cell line gene **expressions**:
 
 `https://cancer.sanger.ac.uk/cosmic-download/download/index?table=V92_38_COMPLETEGENEEXPRESSION&samplename=MCF7&token=<TOKEN_NUMBER>`
 `https://cancer.sanger.ac.uk/cosmic-download/download/index?table=V92_37_CLP_COMPLETEGENEEXPR&samplename=MCF7&token=<TOKEN_NUMBER>`
+
+Note: some sample name entries have to be entered withou using "-" symbol

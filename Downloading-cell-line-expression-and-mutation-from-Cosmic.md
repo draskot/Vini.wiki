@@ -1,7 +1,6 @@
 * visit [https://cancer.sanger.ac.uk/cosmic/download](https://cancer.sanger.ac.uk/cosmic/download)
 * login
 * generate [Cosmic Token](https://github.com/draskot/Vini/wiki/Cosmic-TOKEN) to be used in download link
-*
 
 
 Example of download link format for MCF7 cell line gene **mutations**:

@@ -5,7 +5,7 @@
 
 Example of download link format for MCF7 cell line gene **mutations**:
 
-`https://cancer.sanger.ac.uk/cosmic-download/download/index?table=V92_37_MUTANT&samplename=MCF7&token=<TOKEN_NUMBER>`
+`https://cancer.sanger.ac.uk/cosmic-download/download/index?table=V92_37_MUTANT&samplename=<sample_name>&token=<TOKEN_NUMBER>`
 
 Example of download link format for MCF7 cell line gene **expressions**:
 

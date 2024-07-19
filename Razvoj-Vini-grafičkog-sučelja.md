@@ -1,20 +1,22 @@
-Razvoj Vini grafičkog sučelja s korisničkom provjerom na superračunalu
-Uvod
-Ova kuharica je vodič za razvoj Vini grafičkog sučelja na superračunalu koristeći Flask za pozadinski razvoj i Visual Studio Code (VS Code) za daljinski razvoj. Uključuje funkcionalnost provjere korisnika putem korisničkih imena i provjere autentičnosti temeljene na SSH ključevima.
-1. Preduvjeti
+****Razvoj Vini grafičkog sučelja s korisničkom provjerom na superračunalu****
 
+Uvod
+
+Ovo je vodič za razvoj Vini grafičkog sučelja na superračunalu koristeći Flask za pozadinski razvoj i Visual Studio Code (VS Code) za daljinski razvoj. Uključuje funkcionalnost provjere korisnika putem korisničkih imena i provjere autentičnosti temeljene na SSH ključevima.
+
+1. Preduvjeti:
               o Osiguran SSH pristup superračunalu na kojem je Vini instaliran.
               o Autentifikacija temeljenu na SSH ključu za sigurnu prijavu.
 
-2. Razvojno okruženje
+2. Razvojno okruženje:
              o Lokalni stroj s instaliranim VS Code softverom i njegovim ekstenzijama za razvoj na daljinu.
              o Superračunalo na kojem su instalirani Vini, Python, Flask i Paramiko.
 
-3. Alati i biblioteke
+3. Alati i biblioteke:
             o Flask: Python web framework za razvoj back-end i front-end web aplikacija.
             o Paramiko: Python biblioteka za SSH komunikaciju (za interakciju s Vini).
             
-4. VS Code ekstenzije
+4. VS Code ekstenzije: 
 
 o Remote - SSH: Omogućuje povezivanje Visual Studio Code alata sa superračunalom preko SSH.
 o Python: Pruža podršku za Python jezik i njegove alate.
@@ -22,13 +24,17 @@ o Jinja: Pruža podršku za Jinja jezik za izradu predložaka, koji se obično k
 o Flask Snippets: Skup programa za uobičajene Flask operacije, koji se mogu brzo i jednostavno umetnuti u Flask kod.
 o Live Server: Lokalni razvojni poslužitelj s mogućnošću ponovnog uživo (live) učitavanja za statične i dinamičke web stranice.
 o Pylance: Brza i točna analiza Python koda i IntelliSense (Automatsko dovršavanje koda i savjeti za brže pisanje koda s manje pogrešaka).
-5. Postavljanje Apache servera za Flask na virtualki eth.irb.hr
 
-Na eth.irb.hr virtualki je Apache već instaliran, inače ga treba instalirati sa:
-. sudo apt install apache2 -y
-Instalirati mod_wsgi kako bi Apache mogao opsluživati Python aplikacije: 
-sudo apt install libapache2-mod-wsgi-py3 –y
-Kreirati WSGI datoteku (flaskapp.wsgi ) za Flask aplikaciju u Flask apl. folderu slijedećeg sadržaja:
+5. Postavljanje Apache servera za Flask na nekoj virtualki. Ovdje koristimo eth.irb.hr virtualku!
+
+• Na eth.irb.hr je Apache već instaliran. Inače ga treba instalirati sa:
+  sudo apt install apache2 -y
+
+• Instalirati mod_wsgi kako bi Apache mogao opsluživati Python aplikacije: 
+  sudo apt install libapache2-mod-wsgi-py3 –y
+
+• Kreirati WSGI datoteku (flaskapp.wsgi ) za Flask aplikaciju u Flask aplikacijskom folderu slijedećeg sadržaja:
+
 import sys
 import logging
 logging.basicConfig(stream=sys.stderr)
@@ -51,11 +57,19 @@ Kreirati novu Apache konfiguracijsku datoteku /etc/apache2/sites-available/flask
     ErrorLog ${APACHE_LOG_DIR}/flaskapp_error.log
     CustomLog ${APACHE_LOG_DIR}/flaskapp_access.log combined
 </VirtualHost>
-Enable novi sajt i mod_wsgi module:
-sudo a2enmod wsgi
-sudo a2ensite flaskapp
-Restartati Apache:
-sudo systemctl restart apache2
+
+• Napraviti <enable> novog sajta i mod_wsgi modula:
+  sudo a2enmod wsgi
+  sudo a2ensite flaskapp
+
+• Apache restart:
+  sudo systemctl restart apache2
+
+• Konfigurirati Apache kako bi mogao koristiti https:
+  sudo apt install certbot python3-certbot-apache -y
+  sudo certbot --apache -d eth.irb.hr
+
+
 
 
 6. Izrada Vini GUI softvera

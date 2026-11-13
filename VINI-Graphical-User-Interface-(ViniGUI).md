@@ -1,39 +1,31 @@
-****Razvoj Vini grafičkog sučelja s korisničkom provjerom na superračunalu****
+Introduction
+This is a guide for developing the Vini graphical user interface on a supercomputer using Flask for back-end development and Visual Studio Code (VS Code) for remote development. It includes user verification functionality via usernames and SSH key-based authentication.
 
-Uvod
+Author: Tia Rapo, Faculty of Electrical Engineering and Computing (FER), University of Zagreb 
 
-Ovo je vodič za razvoj Vini grafičkog sučelja na superračunalu koristeći Flask za pozadinski razvoj i Visual Studio Code (VS Code) za daljinski razvoj. Uključuje funkcionalnost provjere korisnika putem korisničkih imena i provjere autentičnosti temeljene na SSH ključevima.
+1. Prerequisites:
+	• Ensured SSH access to the supercomputer on which Vini is installed.
+	• SSH key-based authentication for secure login.
+2. Development Environment:
+	• Local machine with VS Code software and its extensions for remote development installed.
+	• Supercomputer on which Vini, Python, Flask, and Paramiko are installed.
+3. Tools and Libraries:
+	• Flask: Python web framework for developing back-end and front-end web applications.
+	• Paramiko: Python library for SSH communication (for interacting with Vini).
+4. VS Code Extensions:
+	• Remote - SSH: Enables connecting Visual Studio Code tools with the supercomputer via SSH.
+	• Python: Provides support for the Python language and its tools.
+	• Jinja: Provides support for the Jinja templating language, which is commonly used in Flask applications to create HTML templates.
+	• Flask Snippets: A collection of snippets for common Flask operations, which can be quickly and easily inserted into Flask code.
+	• Live Server: A local development server with live reload capability for static and dynamic web pages.
+	• Pylance: Fast and accurate Python code analysis and IntelliSense (code auto-completion and tips for writing code faster with fewer errors).
+5. Setting up an Apache server for Flask on a virtual machine. Here we use the eth.irb.hr VM!
+	• On eth.irb.hr, Apache is already installed. Otherwise, it needs to be installed with:
+sudo apt install apache2 -y
+	• Install mod_wsgi so Apache can serve Python applications:
+sudo apt install libapache2-mod-wsgi-py3 -y
+	• Create a WSGI file (flaskapp.wsgi) for the Flask application in the Flask application folder with the following content:
 
-1. Preduvjeti:
-              o Osiguran SSH pristup superračunalu na kojem je Vini instaliran.
-              o Autentifikacija temeljenu na SSH ključu za sigurnu prijavu.
-
-2. Razvojno okruženje:
-             o Lokalni stroj s instaliranim VS Code softverom i njegovim ekstenzijama za razvoj na daljinu.
-             o Superračunalo na kojem su instalirani Vini, Python, Flask i Paramiko.
-
-3. Alati i biblioteke:
-            o Flask: Python web framework za razvoj back-end i front-end web aplikacija.
-            o Paramiko: Python biblioteka za SSH komunikaciju (za interakciju s Vini).
-            
-4. VS Code ekstenzije: 
-
-o Remote - SSH: Omogućuje povezivanje Visual Studio Code alata sa superračunalom preko SSH.
-o Python: Pruža podršku za Python jezik i njegove alate.
-o Jinja: Pruža podršku za Jinja jezik za izradu predložaka, koji se obično koristi u Flask aplikacijama za stvaranje HTML predložaka (template-a).
-o Flask Snippets: Skup programa za uobičajene Flask operacije, koji se mogu brzo i jednostavno umetnuti u Flask kod.
-o Live Server: Lokalni razvojni poslužitelj s mogućnošću ponovnog uživo (live) učitavanja za statične i dinamičke web stranice.
-o Pylance: Brza i točna analiza Python koda i IntelliSense (Automatsko dovršavanje koda i savjeti za brže pisanje koda s manje pogrešaka).
-
-5. Postavljanje Apache servera za Flask na nekoj virtualki. Ovdje koristimo eth.irb.hr virtualku!
-
-• Na eth.irb.hr je Apache već instaliran. Inače ga treba instalirati sa:
-  sudo apt install apache2 -y
-
-• Instalirati mod_wsgi kako bi Apache mogao opsluživati Python aplikacije: 
-  sudo apt install libapache2-mod-wsgi-py3 –y
-
-• Kreirati WSGI datoteku (flaskapp.wsgi ) za Flask aplikaciju u Flask aplikacijskom folderu slijedećeg sadržaja:
 
 import sys
 import logging
@@ -58,28 +50,25 @@ Kreirati novu Apache konfiguracijsku datoteku /etc/apache2/sites-available/flask
     CustomLog ${APACHE_LOG_DIR}/flaskapp_access.log combined
 </VirtualHost>
 
-• Napraviti <enable> novog sajta i mod_wsgi modula:
+• Enable the new site and the mod_wsgi module:
   sudo a2enmod wsgi
   sudo a2ensite flaskapp
 
 • Apache restart:
   sudo systemctl restart apache2
 
-• Konfigurirati Apache kako bi mogao koristiti https:
+• Configure Apache to use HTTPS:
   sudo apt install certbot python3-certbot-apache -y
   sudo certbot --apache -d eth.irb.hr
 
 
-
-
-6. Izrada Vini GUI softvera
-
-• Otvoriti VS Code i instalirati Remote - SSH proširenje.
-• Koristiti naredbu Remote-SSH: Connect to Host... u paleti naredbi VS Code (Ctrl+Shift+P ili Cmd+Shift+P).
-• Unijeti detalje SSH veze za superračunalo (korisničko ime, ime hosta/IP).
-• SSH na superračunalo  kreirati direktorij za svoj Flask projekt.
-• Instalirati Flask i Paramiko softver koristeći pip.
-• Kreirati Flask aplikaciju i testirati je
+6. Developing the Vini GUI Software
+• Open VS Code and install the Remote - SSH extension.
+• Use the command Remote-SSH: Connect to Host... in the VS Code Command Palette (Ctrl+Shift+P or Cmd+Shift+P).
+• Enter the SSH connection details for the supercomputer (username, hostname/IP).
+• SSH into the supercomputer → create a directory for your Flask project.
+• Install the Flask and Paramiko software using pip.
+• Create the Flask application and test it.
 
 
 Appendix
